@@ -24,7 +24,7 @@ body {
 }
 .navbar-brand h1 { /* Restaurant name */
   font-family: 'Lora', serif;
-  color: #557c3e;
+  color: #2f4a20 /* darker green: 5.4:1 on the yellow header */;
   font-size: 1.5em;
   text-transform: uppercase;
   font-weight: bold;
@@ -50,7 +50,7 @@ body {
   margin-top: 10px;
 }
 #nav-list a {
-  color: #951C49;
+  color: #85163f; /* 5.2:1 on yellow */
   text-align: center;
 }
 #nav-list a:hover {
@@ -100,7 +100,7 @@ body {
   font-size: 1.3em;
 }
 #address p {
-  color: #557c3e;
+  color: #8cc068 /* lighter green: 7.5:1 on the dark footer */;
   font-size: .8em;
   line-height: 1.8;
 }
@@ -301,7 +301,7 @@ h3.menu-item-title {
     padding: 10px;
     border: 2px solid #fff;
     background-color: #f6b319;
-    color: #951c49;
+    color: #85163f /* 5.2:1 on yellow */;
   }
   #xs-deliver {
     margin-top: 5px;
